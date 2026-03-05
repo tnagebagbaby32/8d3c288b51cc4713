@@ -1,0 +1,317 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:04.64,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.24,0:00:08.28,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.36,0:00:11.24,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:12.28,0:00:14.00,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.08,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.72,0:00:20.60,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.48,0:00:24.76,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.92,0:00:28.56,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.64,0:00:31.04,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.76,0:00:34.76,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.84,0:00:36.72,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.96,0:00:42.68,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:06.88,0:01:08.84,Default,,0,0,0,,{\i1}And our hero{\i0}
+Dialogue: 0,0:01:29.52,0:01:33.44,Default,,0,0,0,,{\an8}{\i1}Last episode, I contacted Bago Go,{\i0}\N{\i1}the illegal arms dealer!{\i0}
+Dialogue: 0,0:01:34.12,0:01:36.80,Default,,0,0,0,,{\i1}I was hoping to buy weapons{\i0}\N{\i1}to defeat BoBoiBoy,{\i0}
+Dialogue: 0,0:01:36.88,0:01:39.80,Default,,0,0,0,,{\i1}but they cost millions!{\i0}
+Dialogue: 0,0:01:39.88,0:01:42.52,Default,,0,0,0,,{\i1}I fainted just from hearing the price!{\i0}
+Dialogue: 0,0:01:42.60,0:01:45.32,Default,,0,0,0,,"Fifty million and 50 cents"?
+Dialogue: 0,0:01:48.16,0:01:49.60,Default,,0,0,0,,{\i1}When I woke up,{\i0}
+Dialogue: 0,0:01:49.68,0:01:52.52,Default,,0,0,0,,{\i1}I found out that{\i0}\N{\i1}Probe had sold my spaceship!{\i0}
+Dialogue: 0,0:01:52.60,0:01:55.52,Default,,0,0,0,,{\i1}And all he had bought{\i0}\N{\i1}was an electric spatula!{\i0}
+Dialogue: 0,0:01:55.60,0:02:00.04,Default,,0,0,0,,{\i1}But thankfully, he managed to get{\i0}\N{\i1}the Mukalakus Robot Destroyer for free.{\i0}
+Dialogue: 0,0:02:08.24,0:02:11.56,Default,,0,0,0,,Looks like this Mukalakus robot\Nis truly impressive.
+Dialogue: 0,0:02:11.64,0:02:14.20,Default,,0,0,0,,See, Mr. Boss?\NIt was clever of me to buy it.
+Dialogue: 0,0:02:14.28,0:02:16.60,Default,,0,0,0,,"Clever"? You most definitely are.
+Dialogue: 0,0:02:16.68,0:02:19.04,Default,,0,0,0,,Clever enough\Nto sell my spaceship, that is!
+Dialogue: 0,0:02:20.32,0:02:25.04,Default,,0,0,0,,If this robot does not live up\Nto my expectations, you're toast!
+Dialogue: 0,0:02:25.12,0:02:27.92,Default,,0,0,0,,Computer, activate this robot immediately.
+Dialogue: 0,0:02:28.00,0:02:29.96,Default,,0,0,0,,How am I supposed to do that, Boss?
+Dialogue: 0,0:02:30.04,0:02:33.04,Default,,0,0,0,,Didn't Bago Go say there is no known\Nenergy able to power up this robot?
+Dialogue: 0,0:02:34.20,0:02:36.40,Default,,0,0,0,,That's what he thought.
+Dialogue: 0,0:02:36.48,0:02:40.44,Default,,0,0,0,,He doesn't know that Earth has
+Dialogue: 0,0:02:40.52,0:02:42.56,Default,,0,0,0,,cocoa energy!
+Dialogue: 0,0:02:44.56,0:02:46.28,Default,,0,0,0,,Hey, he's right!
+Dialogue: 0,0:02:47.76,0:02:50.92,Default,,0,0,0,,Probe, bring me the extra cocoa\Nfrom Tok Aba's.
+Dialogue: 0,0:02:51.00,0:02:52.40,Default,,0,0,0,,Yes, Mr. Boss!
+Dialogue: 0,0:02:54.52,0:02:57.40,Default,,0,0,0,,Man, we thought\Nyou were going to stay here forever.
+Dialogue: 0,0:02:58.04,0:02:59.04,Default,,0,0,0,,Not really.
+Dialogue: 0,0:02:59.12,0:03:01.56,Default,,0,0,0,,What a shame. Can't you stay, BoBoiBoy?
+Dialogue: 0,0:03:01.64,0:03:02.68,Default,,0,0,0,,I can't do that.
+Dialogue: 0,0:03:02.76,0:03:04.28,Default,,0,0,0,,We're starting school again.
+Dialogue: 0,0:03:04.36,0:03:06.84,Default,,0,0,0,,Oh man.\NHow about attending the school here?
+Dialogue: 0,0:03:06.92,0:03:09.56,Default,,0,0,0,,That's right, you should! Easy!
+Dialogue: 0,0:03:10.64,0:03:11.84,Default,,0,0,0,,Easy for you to say.
+Dialogue: 0,0:03:11.92,0:03:14.08,Default,,0,0,0,,I know! You should split into three.
+Dialogue: 0,0:03:14.16,0:03:15.40,Default,,0,0,0,,One could go to school,
+Dialogue: 0,0:03:15.48,0:03:18.20,Default,,0,0,0,,another could stay home,\Nand the other could stay here!
+Dialogue: 0,0:03:18.28,0:03:20.92,Default,,0,0,0,,That is impossible\Ngiven how limited his powers are!
+Dialogue: 0,0:03:21.00,0:03:23.76,Default,,0,0,0,,Exactly! Do you want him\Nto lose his memory and go crazy?
+Dialogue: 0,0:03:24.76,0:03:28.12,Default,,0,0,0,,Then what do we do?\NIt's so sad that BoBoiBoy is going home.
+Dialogue: 0,0:03:28.20,0:03:30.92,Default,,0,0,0,,Come on, guys. You're being too emotional.
+Dialogue: 0,0:03:31.00,0:03:34.16,Default,,0,0,0,,It's okay. Ochobot will still be here.
+Dialogue: 0,0:03:34.24,0:03:36.60,Default,,0,0,0,,Wait, you won't bring me home with you?
+Dialogue: 0,0:03:36.68,0:03:39.04,Default,,0,0,0,,No, you still have to help out Tok Aba.
+Dialogue: 0,0:03:41.28,0:03:45.64,Default,,0,0,0,,I want to come along! Don't leave me!
+Dialogue: 0,0:03:45.72,0:03:47.92,Default,,0,0,0,,And now he's the one crying.
+Dialogue: 0,0:03:48.00,0:03:49.44,Default,,0,0,0,,Guys, you don't have--
+Dialogue: 0,0:03:56.00,0:03:57.20,Default,,0,0,0,,That hurts.
+Dialogue: 0,0:03:57.92,0:03:59.72,Default,,0,0,0,,Wait, what just happened?
+Dialogue: 0,0:03:59.80,0:04:01.16,Default,,0,0,0,,Oh man.
+Dialogue: 0,0:04:01.68,0:04:03.08,Default,,0,0,0,,Hold up! What's that?
+Dialogue: 0,0:04:10.60,0:04:12.16,Default,,0,0,0,,It's huge!
+Dialogue: 0,0:04:12.24,0:04:13.40,Default,,0,0,0,,What even is that?
+Dialogue: 0,0:04:21.32,0:04:22.96,Default,,0,0,0,,What kind of a robot is it?
+Dialogue: 0,0:04:26.68,0:04:30.00,Default,,0,0,0,,How is it? Do you like my new robot?
+Dialogue: 0,0:04:34.24,0:04:36.40,Default,,0,0,0,,Oh no, it's Square-head!
+Dialogue: 0,0:04:36.48,0:04:37.60,Default,,0,0,0,,Take this!
+Dialogue: 0,0:04:48.40,0:04:49.80,Default,,0,0,0,,Everyone, run!
+Dialogue: 0,0:04:52.04,0:04:53.80,Default,,0,0,0,,Do you think you can run?
+Dialogue: 0,0:04:57.24,0:04:58.28,Default,,0,0,0,,It's so fast!
+Dialogue: 0,0:05:09.56,0:05:12.28,Default,,0,0,0,,Ying! How dare you?
+Dialogue: 0,0:05:16.72,0:05:18.72,Default,,0,0,0,,Super Powerful Punch!
+Dialogue: 0,0:05:21.84,0:05:23.96,Default,,0,0,0,,Punch Eating Mukalakus!
+Dialogue: 0,0:05:33.24,0:05:35.68,Default,,0,0,0,,Gosh, the level of his power is so high!
+Dialogue: 0,0:05:42.76,0:05:44.72,Default,,0,0,0,,It's so strong!
+Dialogue: 0,0:05:45.68,0:05:48.16,Default,,0,0,0,,You're going to pay for this, Adu Du!\NNow, Gopal!
+Dialogue: 0,0:05:48.24,0:05:49.72,Default,,0,0,0,,Got it!
+Dialogue: 0,0:05:51.96,0:05:54.16,Default,,0,0,0,,Um, what am I supposed to do again?
+Dialogue: 0,0:05:56.28,0:05:59.88,Default,,0,0,0,,Sheesh, right now you should turn\Nthose objects into food.
+Dialogue: 0,0:06:01.20,0:06:03.96,Default,,0,0,0,,Okay. Food Transformation!
+Dialogue: 0,0:06:05.68,0:06:08.12,Default,,0,0,0,,Geez, if you want to have lunch,\Njust go home!
+Dialogue: 0,0:06:09.04,0:06:11.56,Default,,0,0,0,,Then eat this! Earth Pillar!
+Dialogue: 0,0:06:16.00,0:06:18.16,Default,,0,0,0,,Reverse Transformation!
+Dialogue: 0,0:06:18.24,0:06:19.52,Default,,0,0,0,,You're done for!
+Dialogue: 0,0:06:25.84,0:06:27.00,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:06:28.08,0:06:29.32,Default,,0,0,0,,Now, it's your turn!
+Dialogue: 0,0:06:30.36,0:06:32.28,Default,,0,0,0,,{\an8}-Please don't!\N-Fire!
+Dialogue: 0,0:06:33.48,0:06:34.92,Default,,0,0,0,,Earth Barrier!
+Dialogue: 0,0:06:40.56,0:06:41.56,Default,,0,0,0,,Garbage!
+Dialogue: 0,0:06:41.64,0:06:43.48,Default,,0,0,0,,Did you say "garbage"?
+Dialogue: 0,0:06:43.56,0:06:45.16,Default,,0,0,0,,BoBoiBoy Elemental--
+Dialogue: 0,0:06:45.24,0:06:47.40,Default,,0,0,0,,You're planning on splitting? Dream on!
+Dialogue: 0,0:06:47.48,0:06:50.04,Default,,0,0,0,,Mukalakus Cannon!
+Dialogue: 0,0:07:01.64,0:07:03.08,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:07:03.16,0:07:04.52,Default,,0,0,0,,He's losing power!
+Dialogue: 0,0:07:04.60,0:07:06.28,Default,,0,0,0,,Attack him right now, BoBoiBoy!
+Dialogue: 0,0:07:06.36,0:07:09.76,Default,,0,0,0,,BoBoiBoy Elemental Split!
+Dialogue: 0,0:07:15.32,0:07:17.44,Default,,0,0,0,,BoBoiBoy Thunderstorm!
+Dialogue: 0,0:07:22.48,0:07:25.00,Default,,0,0,0,,BoBoiBoy Cyclone!
+Dialogue: 0,0:07:25.08,0:07:26.32,Default,,0,0,0,,Attack him!
+Dialogue: 0,0:07:36.32,0:07:38.04,Default,,0,0,0,,Thunderstorm Blade!
+Dialogue: 0,0:07:44.92,0:07:46.32,Default,,0,0,0,,Cyclone Sphere!
+Dialogue: 0,0:07:58.84,0:07:59.72,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:08:01.04,0:08:02.04,Default,,0,0,0,,-Take this!\N-Take this!
+Dialogue: 0,0:08:03.40,0:08:04.68,Default,,0,0,0,,No!
+Dialogue: 0,0:08:21.12,0:08:22.40,Default,,0,0,0,,You have lost, Adu Du!
+Dialogue: 0,0:08:24.00,0:08:24.84,Default,,0,0,0,,"Lost"?
+Dialogue: 0,0:08:26.32,0:08:28.16,Default,,0,0,0,,He still thinks that he's winning.
+Dialogue: 0,0:08:28.24,0:08:30.92,Default,,0,0,0,,Not even close, BoBoiBoy!
+Dialogue: 0,0:08:31.00,0:08:32.56,Default,,0,0,0,,Probe, now!
+Dialogue: 0,0:08:32.64,0:08:33.72,Default,,0,0,0,,I'm taking him!
+Dialogue: 0,0:08:33.80,0:08:35.52,Default,,0,0,0,,Hey, let me go!
+Dialogue: 0,0:08:35.60,0:08:36.76,Default,,0,0,0,,-What?\N-What?
+Dialogue: 0,0:08:39.36,0:08:41.00,Default,,0,0,0,,That hurt.
+Dialogue: 0,0:08:50.12,0:08:51.48,Default,,0,0,0,,What are you doing with Ochobot?
+Dialogue: 0,0:08:51.56,0:08:54.56,Default,,0,0,0,,I'm taking the energy from\Nthe Power Sphere!
+Dialogue: 0,0:08:55.16,0:08:57.40,Default,,0,0,0,,He's sucking out power from Ochobot!
+Dialogue: 0,0:08:57.48,0:08:58.52,Default,,0,0,0,,Let him go!
+Dialogue: 0,0:09:02.84,0:09:05.88,Default,,0,0,0,,I came prepared this time, BoBoiBoy!
+Dialogue: 0,0:09:06.64,0:09:08.32,Default,,0,0,0,,Earth Pile!
+Dialogue: 0,0:09:15.32,0:09:17.60,Default,,0,0,0,,-That's so amazing.\N-Oh no! Mr. Boss!
+Dialogue: 0,0:09:17.68,0:09:20.00,Default,,0,0,0,,See? You don't need new powers.
+Dialogue: 0,0:09:32.64,0:09:33.48,Default,,0,0,0,,-Earth!\N-Earth!
+Dialogue: 0,0:09:35.84,0:09:38.96,Default,,0,0,0,,-How dare you, Adu Du!\N-What are you saying?
+Dialogue: 0,0:09:39.04,0:09:41.60,Default,,0,0,0,,Red Lightsaber!
+Dialogue: 0,0:09:50.76,0:09:51.80,Default,,0,0,0,,You're amazing!
+Dialogue: 0,0:09:53.00,0:09:54.96,Default,,0,0,0,,You're finished!
+Dialogue: 0,0:09:55.04,0:09:58.20,Default,,0,0,0,,Maximum Laser Shot!
+Dialogue: 0,0:10:06.92,0:10:08.28,Default,,0,0,0,,You garbage!
+Dialogue: 0,0:10:08.36,0:10:10.24,Default,,0,0,0,,It's over now!
+Dialogue: 0,0:10:10.32,0:10:11.16,Default,,0,0,0,,Finish them!
+Dialogue: 0,0:10:14.08,0:10:16.00,Default,,0,0,0,,Stop.
+Dialogue: 0,0:10:16.08,0:10:17.40,Default,,0,0,0,,"Stop"?
+Dialogue: 0,0:10:18.92,0:10:19.84,Default,,0,0,0,,Take this!
+Dialogue: 0,0:10:28.08,0:10:29.68,Default,,0,0,0,,Stop!
+Dialogue: 0,0:10:29.76,0:10:33.16,Default,,0,0,0,,Wait, what's that?\NDo you want me to stop this?
+Dialogue: 0,0:10:39.04,0:10:41.12,Default,,0,0,0,,Stop.
+Dialogue: 0,0:10:41.20,0:10:42.60,Default,,0,0,0,,That's enough.
+Dialogue: 0,0:10:49.28,0:10:52.40,Default,,0,0,0,,There's no one who can stop me now!
+Dialogue: 0,0:10:52.48,0:10:54.52,Default,,0,0,0,,You're amazing, Mr. Boss! Amazing!
+Dialogue: 0,0:10:54.60,0:10:56.48,Default,,0,0,0,,BoBoiBoy is finished!
+Dialogue: 0,0:10:58.32,0:11:00.20,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:11:06.00,0:11:08.60,Default,,0,0,0,,Oh no! He's about to get\Nhis new powers, Mr. Boss!
+Dialogue: 0,0:11:08.68,0:11:10.48,Default,,0,0,0,,What? Dream on!
+Dialogue: 0,0:11:17.68,0:11:18.80,Default,,0,0,0,,I am
+Dialogue: 0,0:11:19.36,0:11:22.04,Default,,0,0,0,,BoBoiBoy Quake!
+Dialogue: 0,0:11:28.52,0:11:29.52,Default,,0,0,0,,What is that?
+Dialogue: 0,0:11:29.60,0:11:32.04,Default,,0,0,0,,Giga Punch!
+Dialogue: 0,0:11:38.20,0:11:39.76,Default,,0,0,0,,What is that creature?
+Dialogue: 0,0:11:39.84,0:11:42.16,Default,,0,0,0,,How dare you hurt my friends?
+Dialogue: 0,0:11:43.12,0:11:45.28,Default,,0,0,0,,I will teach you a lesson, Adu Du!
+Dialogue: 0,0:11:46.28,0:11:49.64,Default,,0,0,0,,You will teach me a lesson?\NIn your dreams!
+Dialogue: 0,0:12:18.68,0:12:19.84,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:12:21.48,0:12:24.36,Default,,0,0,0,,Tri-Laser Maxima!
+Dialogue: 0,0:12:33.80,0:12:36.56,Default,,0,0,0,,You are finished, BoBoiBoy!
+Dialogue: 0,0:12:36.64,0:12:38.36,Default,,0,0,0,,What? Finished?
+Dialogue: 0,0:12:43.44,0:12:44.60,Default,,0,0,0,,What?
+Dialogue: 0,0:12:50.88,0:12:52.16,Default,,0,0,0,,-Quake!\N-Yeah?
+Dialogue: 0,0:12:52.24,0:12:53.88,Default,,0,0,0,,Let's attack him together!
+Dialogue: 0,0:12:55.68,0:12:57.08,Default,,0,0,0,,Thunderstorm Blade!
+Dialogue: 0,0:12:58.44,0:13:00.44,Default,,0,0,0,,You've finally gotten your new powers.
+Dialogue: 0,0:13:00.52,0:13:02.36,Default,,0,0,0,,Quick, finish him off!
+Dialogue: 0,0:13:03.28,0:13:04.36,Default,,0,0,0,,All right!
+Dialogue: 0,0:13:09.52,0:13:10.68,Default,,0,0,0,,Take this!
+Dialogue: 0,0:13:15.00,0:13:17.12,Default,,0,0,0,,Cyclone Hoverboard!
+Dialogue: 0,0:13:19.00,0:13:20.00,Default,,0,0,0,,Sky Shuriken!
+Dialogue: 0,0:13:27.28,0:13:28.36,Default,,0,0,0,,Lightning Speed!
+Dialogue: 0,0:13:45.36,0:13:46.64,Default,,0,0,0,,No!
+Dialogue: 0,0:14:03.44,0:14:04.72,Default,,0,0,0,,Awesome.
+Dialogue: 0,0:14:16.20,0:14:17.76,Default,,0,0,0,,Hey, BoBoiBoy is awake!
+Dialogue: 0,0:14:18.92,0:14:21.96,Default,,0,0,0,,Are you all right, BoBoiBoy? Are you okay?
+Dialogue: 0,0:14:22.04,0:14:23.48,Default,,0,0,0,,Hello, BoBoiBoy?
+Dialogue: 0,0:14:23.56,0:14:26.08,Default,,0,0,0,,Hey, you'll end up breaking my grandchild!
+Dialogue: 0,0:14:28.88,0:14:30.24,Default,,0,0,0,,My head.
+Dialogue: 0,0:14:30.32,0:14:33.08,Default,,0,0,0,,Thank you, BoBoiBoy. For saving all of us.
+Dialogue: 0,0:14:33.16,0:14:36.16,Default,,0,0,0,,Yeah, if not for you,\Nwe would have all been goners!
+Dialogue: 0,0:14:36.24,0:14:38.72,Default,,0,0,0,,What happened to Adu Du?
+Dialogue: 0,0:14:38.80,0:14:41.60,Default,,0,0,0,,Probe was just in time to save him,\Nand then…
+Dialogue: 0,0:14:41.68,0:14:45.16,Default,,0,0,0,,No, you shouldn't worry about him.\NYou're still recovering.
+Dialogue: 0,0:14:45.24,0:14:48.04,Default,,0,0,0,,Yeah, how about you have\None of my cookies instead?
+Dialogue: 0,0:14:48.12,0:14:50.24,Default,,0,0,0,,-They'll help you recover faster.\N-Hey, you.
+Dialogue: 0,0:14:50.32,0:14:52.64,Default,,0,0,0,,These won't help him.\NThey'll make him worse.
+Dialogue: 0,0:14:52.72,0:14:54.60,Default,,0,0,0,,Oh man…
+Dialogue: 0,0:14:57.52,0:14:59.16,Default,,0,0,0,,Food Transformation!
+Dialogue: 0,0:14:59.84,0:15:02.80,Default,,0,0,0,,Here's a cookie, BoBoiBoy.\NI'm sure it's delicious!
+Dialogue: 0,0:15:03.32,0:15:06.16,Default,,0,0,0,,You can't change my badge\Ninto a cookie whenever you like!
+Dialogue: 0,0:15:06.24,0:15:09.16,Default,,0,0,0,,-Are you trying to pick a fight with me?\N-Sorry, Ying.
+Dialogue: 0,0:15:09.24,0:15:10.28,Default,,0,0,0,,-Awesome!\N-My bad.
+Dialogue: 0,0:15:10.36,0:15:11.36,Default,,0,0,0,,"My bad"?
+Dialogue: 0,0:15:12.20,0:15:14.44,Default,,0,0,0,,Thousand Speed Slash!
+Dialogue: 0,0:15:14.52,0:15:15.76,Default,,0,0,0,,No!
+Dialogue: 0,0:15:16.28,0:15:18.92,Default,,0,0,0,,{\an8}{\i1}Attention. A high-speed train{\i0}\N{\i1}will be arriving soon.{\i0}
+Dialogue: 0,0:15:19.00,0:15:20.40,Default,,0,0,0,,{\an8}3 DAYS LATER…
+Dialogue: 0,0:15:20.48,0:15:24.52,Default,,0,0,0,,{\an8}{\i1}Please stand behind the yellow line{\i0}\N{\i1}for your own safety.{\i0}
+Dialogue: 0,0:15:24.60,0:15:27.84,Default,,0,0,0,,{\i1}Because if you were to get hit,{\i0}\N{\i1}I would be blamed.{\i0}
+Dialogue: 0,0:15:27.92,0:15:29.52,Default,,0,0,0,,Did you hear that, BoBoiBoy?
+Dialogue: 0,0:15:29.60,0:15:32.20,Default,,0,0,0,,The train is coming soon.\NDo you have your bag?
+Dialogue: 0,0:15:32.28,0:15:33.56,Default,,0,0,0,,Yeah, I have it, Tok.
+Dialogue: 0,0:15:34.88,0:15:36.28,Default,,0,0,0,,Take care of yourself.
+Dialogue: 0,0:15:36.36,0:15:38.28,Default,,0,0,0,,Don't forget to call when you've arrived.
+Dialogue: 0,0:15:38.36,0:15:39.20,Default,,0,0,0,,Okay, Tok.
+Dialogue: 0,0:15:39.28,0:15:42.04,Default,,0,0,0,,Tok, can't I go with BoBoiBoy?
+Dialogue: 0,0:15:42.12,0:15:45.28,Default,,0,0,0,,You can't, Ochobot.\NWho's going to stay with Tok Aba?
+Dialogue: 0,0:15:45.36,0:15:46.72,Default,,0,0,0,,Oh man.
+Dialogue: 0,0:15:46.80,0:15:49.24,Default,,0,0,0,,{\i1}Please ensure that{\i0}\N{\i1}you are on the right platform.{\i0}
+Dialogue: 0,0:15:50.76,0:15:52.60,Default,,0,0,0,,The train is almost here.
+Dialogue: 0,0:15:52.68,0:15:54.68,Default,,0,0,0,,-Did you forget anything?\N-No, Tok.
+Dialogue: 0,0:15:58.16,0:16:01.88,Default,,0,0,0,,You are my only grandson.\NRemember me even when you're home.
+Dialogue: 0,0:16:03.12,0:16:06.12,Default,,0,0,0,,I would never forget you.\NYou're the most awesome grandpa ever!
+Dialogue: 0,0:16:06.20,0:16:07.60,Default,,0,0,0,,How could I forget you?
+Dialogue: 0,0:16:08.72,0:16:12.20,Default,,0,0,0,,-Okay, go and grab your stuff.\N-All right, Tok.
+Dialogue: 0,0:16:15.88,0:16:18.24,Default,,0,0,0,,-BoBoiBoy! Wait!\N-What?
+Dialogue: 0,0:16:18.32,0:16:23.48,Default,,0,0,0,,Wait for me, BoBoiBoy!
+Dialogue: 0,0:16:34.32,0:16:36.20,Default,,0,0,0,,Hey, what's wrong with you?
+Dialogue: 0,0:16:36.28,0:16:41.76,Default,,0,0,0,,I want to see you off, BoBoiBoy!
+Dialogue: 0,0:16:41.84,0:16:43.60,Default,,0,0,0,,Hey, that's enough.
+Dialogue: 0,0:16:45.16,0:16:46.96,Default,,0,0,0,,Wait, what are you guys doing here?
+Dialogue: 0,0:16:48.00,0:16:49.60,Default,,0,0,0,,We wanted to see you off.
+Dialogue: 0,0:16:49.68,0:16:52.00,Default,,0,0,0,,Yeah, look at how sad Gopal is.
+Dialogue: 0,0:16:52.08,0:16:55.04,Default,,0,0,0,,BoBoiBoy, don't leave me alone!
+Dialogue: 0,0:16:56.96,0:17:00.16,Default,,0,0,0,,Hey, come on.\NI'll come back during the holidays.
+Dialogue: 0,0:17:00.24,0:17:01.60,Default,,0,0,0,,What? Really?
+Dialogue: 0,0:17:02.48,0:17:04.80,Default,,0,0,0,,-You promise, right? Promise?\N-Yeah, I promise.
+Dialogue: 0,0:17:06.48,0:17:08.88,Default,,0,0,0,,You're my greatest best friend, BoBoiBoy!
+Dialogue: 0,0:17:08.96,0:17:10.76,Default,,0,0,0,,You're so dramatic.
+Dialogue: 0,0:17:10.84,0:17:13.56,Default,,0,0,0,,He's just going back home.\NIt's not like he's going to the moon.
+Dialogue: 0,0:17:13.64,0:17:15.48,Default,,0,0,0,,Easy for you to say.
+Dialogue: 0,0:17:16.56,0:17:19.00,Default,,0,0,0,,Here, I made you some cookies.
+Dialogue: 0,0:17:19.08,0:17:21.16,Default,,0,0,0,,You can eat them on the train.
+Dialogue: 0,0:17:22.36,0:17:26.08,Default,,0,0,0,,Just take them.\NI put so much effort into these.
+Dialogue: 0,0:17:26.88,0:17:28.28,Default,,0,0,0,,Okay, thank you.
+Dialogue: 0,0:17:28.36,0:17:31.88,Default,,0,0,0,,{\i1}To all passengers, please wait until{\i0}\N{\i1}the train has come to a complete halt.{\i0}
+Dialogue: 0,0:17:33.40,0:17:35.72,Default,,0,0,0,,BoBoiBoy! Don't ever forget us, okay?
+Dialogue: 0,0:17:35.80,0:17:37.60,Default,,0,0,0,,How could I?
+Dialogue: 0,0:17:37.68,0:17:41.20,Default,,0,0,0,,{\i1}This train will be departing soon.{\i0}\N{\i1}Please make sure…{\i0}
+Dialogue: 0,0:17:41.28,0:17:44.44,Default,,0,0,0,,Oh no, the train's wheels are flat!\NIt can't set out!
+Dialogue: 0,0:17:44.52,0:17:48.48,Default,,0,0,0,,{\i1}Listen, trains move with magnets now.{\i0}\N{\i1}They no longer use tires.{\i0}
+Dialogue: 0,0:17:51.80,0:17:53.28,Default,,0,0,0,,{\i1}Kids these days.{\i0}
+Dialogue: 0,0:17:53.36,0:17:55.08,Default,,0,0,0,,{\an8}That's enough, Gopal.
+Dialogue: 0,0:17:55.16,0:17:56.92,Default,,0,0,0,,Okay, I have to go now.
+Dialogue: 0,0:17:57.44,0:17:58.80,Default,,0,0,0,,See you soon, Tok Aba.
+Dialogue: 0,0:17:58.88,0:18:00.84,Default,,0,0,0,,Send my regards to Mom and Dad.
+Dialogue: 0,0:18:00.92,0:18:02.20,Default,,0,0,0,,Peace be upon you.
+Dialogue: 0,0:18:02.28,0:18:03.64,Default,,0,0,0,,Peace be upon you too.
+Dialogue: 0,0:18:13.20,0:18:15.72,Default,,0,0,0,,{\an8}-Bye!\N-Don't forget your promise to come back!
+Dialogue: 0,0:18:17.16,0:18:20.48,Default,,0,0,0,,You kids are so dramatic.\NDon't worry, he'll be back soon.
+Dialogue: 0,0:18:21.68,0:18:23.68,Default,,0,0,0,,Wait, who's the one leaving here?
+Dialogue: 0,0:18:23.76,0:18:25.20,Default,,0,0,0,,You or BoBoiBoy?
+Dialogue: 0,0:18:26.72,0:18:29.28,Default,,0,0,0,,When you're old,\Nyour memory isn't how it used to be.
+Dialogue: 0,0:18:30.28,0:18:31.52,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:18:32.16,0:18:33.52,Default,,0,0,0,,THE BEST CHOICE
+Dialogue: 0,0:18:37.40,0:18:40.16,Default,,0,0,0,,-See you soon, BoBoiBoy!\N-See you soon, BoBoiBoy! Bye!
+Dialogue: 0,0:18:40.24,0:18:41.88,Default,,0,0,0,,Don't forget to eat my cookies!
+Dialogue: 0,0:18:50.88,0:18:53.72,Default,,0,0,0,,You won this time, BoBoiBoy!
+Dialogue: 0,0:18:53.80,0:18:55.60,Default,,0,0,0,,But just you wait!
+Dialogue: 0,0:18:55.68,0:18:58.24,Default,,0,0,0,,I will return soon, BoBoiBoy!
+Dialogue: 0,0:18:58.32,0:19:01.08,Default,,0,0,0,,I will be back!
+Dialogue: 0,0:19:02.12,0:19:03.24,Default,,0,0,0,,-Mr. Boss?\N-What?
+Dialogue: 0,0:19:03.32,0:19:07.16,Default,,0,0,0,,Please come back inside Cube Fortress,\NMr. Boss. It's going to rain soon.
+Dialogue: 0,0:19:09.12,0:19:10.68,Default,,0,0,0,,What did I do to deserve this?
+Dialogue: 0,0:19:11.40,0:19:14.28,Default,,0,0,0,,6 MONTHS LATER…
+Dialogue: 0,0:19:14.36,0:19:16.08,Default,,0,0,0,,RINTIS ISLAND PRIMARY SCHOOL
+Dialogue: 0,0:19:16.16,0:19:18.20,Default,,0,0,0,,Hey, look at that. It's a new kid.
+Dialogue: 0,0:19:18.28,0:19:21.60,Default,,0,0,0,,Rise! Good morning, Teacher!
+Dialogue: 0,0:19:21.68,0:19:23.44,Default,,0,0,0,,Good morning, Teacher!
+Dialogue: 0,0:19:23.52,0:19:25.12,Default,,0,0,0,,Good morning, everyone!
+Dialogue: 0,0:19:25.20,0:19:27.64,Default,,0,0,0,,Today, all of you will have a new friend.
+Dialogue: 0,0:19:27.72,0:19:29.40,Default,,0,0,0,,What? A new friend?
+Dialogue: 0,0:19:29.48,0:19:31.80,Default,,0,0,0,,-It's a new kid?\N-There he is!
+Dialogue: 0,0:19:31.88,0:19:34.88,Default,,0,0,0,,-Hey, it's a new kid!\N-Who is it?
+Dialogue: 0,0:19:43.60,0:19:46.24,Default,,0,0,0,,{\an8}{\i1}Take my hand{\i0}
+Dialogue: 0,0:19:46.32,0:19:49.84,Default,,0,0,0,,{\an8}{\i1}We're going on an adventure{\i0}
+Dialogue: 0,0:19:49.92,0:19:53.08,Default,,0,0,0,,{\an8}{\i1}You'll sure enjoy it somehow{\i0}
+Dialogue: 0,0:19:53.16,0:19:56.68,Default,,0,0,0,,{\an8}{\i1}There's no better time than now{\i0}
+Dialogue: 0,0:19:56.76,0:19:59.88,Default,,0,0,0,,{\an8}{\i1}Don't be afraid{\i0}
+Dialogue: 0,0:19:59.96,0:20:03.40,Default,,0,0,0,,{\an8}{\i1}Just leave your doubts behind{\i0}
+Dialogue: 0,0:20:03.48,0:20:06.52,Default,,0,0,0,,{\an8}{\i1}It's gonna blow your mind{\i0}
+Dialogue: 0,0:20:06.60,0:20:10.32,Default,,0,0,0,,{\an8}{\i1}Just let it take you away{\i0}
+Dialogue: 0,0:20:10.40,0:20:13.60,Default,,0,0,0,,{\an8}{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:13.68,0:20:17.84,Default,,0,0,0,,{\an8}{\i1}C'mon, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:20:18.36,0:20:23.08,Default,,0,0,0,,{\an8}{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:20:23.80,0:20:26.80,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:20:30.36,0:20:33.36,Default,,0,0,0,,{\an8}{\i1}Trouble awaits{\i0}
+Dialogue: 0,0:20:33.44,0:20:36.80,Default,,0,0,0,,{\an8}{\i1}With every step you enter a new lane{\i0}
+Dialogue: 0,0:20:36.88,0:20:39.92,Default,,0,0,0,,{\an8}{\i1}To catch you by surprise{\i0}
+Dialogue: 0,0:20:40.00,0:20:43.92,Default,,0,0,0,,{\an8}{\i1}So, we're ready to put up a fight{\i0}
+Dialogue: 0,0:20:44.00,0:20:47.16,Default,,0,0,0,,{\an8}{\i1}Trust in me{\i0}
+Dialogue: 0,0:20:47.24,0:20:50.32,Default,,0,0,0,,{\an8}{\i1}I am always here for you{\i0}
+Dialogue: 0,0:20:50.40,0:20:53.44,Default,,0,0,0,,{\an8}{\i1}Every step of the way{\i0}
+Dialogue: 0,0:20:53.52,0:20:57.28,Default,,0,0,0,,{\an8}{\i1}Right beside you to the finish line{\i0}
+Dialogue: 0,0:20:57.36,0:21:00.84,Default,,0,0,0,,{\an8}{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:21:00.92,0:21:05.28,Default,,0,0,0,,{\an8}{\i1}C'mon, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:21:05.36,0:21:10.00,Default,,0,0,0,,{\an8}{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:10.96,0:21:13.92,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:14.00,0:21:17.24,Default,,0,0,0,,{\an8}{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:17.32,0:21:20.32,Default,,0,0,0,,{\an8}{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:20.84,0:21:23.96,Default,,0,0,0,,{\an8}{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:24.04,0:21:27.40,Default,,0,0,0,,{\an8}{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:27.48,0:21:30.40,Default,,0,0,0,,{\an8}{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:30.48,0:21:33.88,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:33.96,0:21:37.40,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:37.48,0:21:40.84,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:40.92,0:21:44.08,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:44.16,0:21:46.92,Default,,0,0,0,,Subtitle translation by:
